@@ -1,0 +1,26 @@
+# ===== Rust (never touch) =====
+**/*.rs
+apps/server/**
+crates/**
+
+# ===== Build outputs =====
+**/dist/**
+**/build/**
+**/.output/**
+**/.turbo/**
+**/.moon/cache/**
+**/target/**
+
+# ===== Dependencies =====
+**/node_modules/**
+**/.pnpm/**
+**/.yarn/**
+**/.npm/**
+
+# ===== Generated files =====
+**/*.lock
+pnpm-lock.yaml
+Cargo.lock
+
+# ===== Misc =====
+**/*.log
