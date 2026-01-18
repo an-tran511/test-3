@@ -1,7 +1,7 @@
 import { createFileRoute } from '@tanstack/solid-router';
 import { Button } from '@erp/ui';
 
-export const Route = createFileRoute('/')({
+export const Route = createFileRoute('/_layout/')({
   component: Home,
 });
 

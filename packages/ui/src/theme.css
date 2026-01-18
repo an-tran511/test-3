@@ -82,6 +82,7 @@
 
   /* Sidebar colors */
   --color-sidebar: var(--sidebar);
+  --color-sidebar-background: var(--sidebar-background);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
   --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
@@ -143,14 +144,15 @@
   --chart-5: var(--amber-10);
 
   /* Sidebar colors */
-  --sidebar: var(--slate-2);
-  --sidebar-foreground: var(--slate-12);
-  --sidebar-primary: var(--blue-9);
-  --sidebar-primary-foreground: white;
-  --sidebar-accent: var(--amber-4);
-  --sidebar-accent-foreground: var(--amber-12);
+  --sidebar-background: var(--slate-2);
+  --sidebar-foreground: var(--slate-11);
+  --sidebar-primary: var(--slate-12);
+  --sidebar-primary-foreground: var(--slate-1);
+  --sidebar-accent: var(--slate-3);
+  --sidebar-accent-foreground: var(--slate-12);
   --sidebar-border: var(--slate-6);
-  --sidebar-ring: var(--blue-8);
+  --sidebar-ring: var(--blue-9);
+  --sidebar: var(--sidebar-background);
 
   /* Outline colors */
   --outline-border: var(--primary);
@@ -207,14 +209,15 @@
   --chart-5: var(--amber-dark-10);
 
   /* Sidebar colors */
-  --sidebar: var(--slate-dark-2);
-  --sidebar-foreground: var(--slate-dark-12);
-  --sidebar-primary: var(--blue-dark-9);
-  --sidebar-primary-foreground: white;
-  --sidebar-accent: var(--amber-dark-4);
-  --sidebar-accent-foreground: var(--amber-dark-12);
+  --sidebar-background: var(--slate-dark-2);
+  --sidebar-foreground: var(--slate-dark-11);
+  --sidebar-primary: var(--slate-dark-12);
+  --sidebar-primary-foreground: var(--slate-dark-1);
+  --sidebar-accent: var(--slate-dark-3);
+  --sidebar-accent-foreground: var(--slate-dark-12);
   --sidebar-border: var(--slate-dark-6);
-  --sidebar-ring: var(--blue-dark-8);
+  --sidebar-ring: var(--blue-dark-9);
+  --sidebar: var(--sidebar-background);
 
   /* Outline colors */
   --outline-border: var(--primary);

@@ -14,9 +14,12 @@
   },
   "dependencies": {
     "@ark-ui/solid": "^5.30.0",
+    "@corvu/dialog": "^0.2.4",
+    "@corvu/drawer": "^0.2.4",
     "@erp/tsconfig": "workspace:*",
     "@fontsource-variable/inter": "^5.2.8",
     "@radix-ui/colors": "^3.0.0",
+    "bagon-hooks": "^0.0.6",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "rolldown-plugin-solid": "^0.2.1",
