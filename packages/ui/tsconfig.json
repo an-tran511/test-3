@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@erp/ui/*": ["src/*"]
+    }
+  },
+  "extends": "@erp/tsconfig/tsconfig.base.json",
+  "include": ["src", "src/components"]
+}

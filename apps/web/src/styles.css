@@ -1,1 +1,8 @@
 @import 'tailwindcss';
+
+@source "./**/*.{ts,tsx}";
+@source "../../../packages/ui/src/**/*.{ts,tsx}";
+
+@import '../../../packages/ui/src/theme.css';
+
+@custom-variant dark (&:is(.dark *));

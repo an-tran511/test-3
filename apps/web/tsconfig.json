@@ -1,16 +1,21 @@
 {
   "compilerOptions": {
-    // General
-    "jsx": "preserve",
-    "jsxImportSource": "solid-js",
-    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    /* Web runtime */
+    "lib": ["DOM", "DOM.Iterable", "ES2020"],
 
-    // Modules
-    "esModuleInterop": true,
-    "isolatedModules": true,
+    /* App-specific checks */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noUncheckedSideEffectImports": true,
+    "allowImportingTsExtensions": true,
 
-    // Type Checking & Safety
-    "skipLibCheck": true,
-    "strict": true
-  }
+    /* Paths */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@erp/ui": ["../../packages/ui/src"]
+    }
+  },
+  "extends": "@erp/tsconfig/tsconfig.base.json",
+  "include": ["src"]
 }

@@ -1,0 +1,321 @@
+/* =========================
+   Imports
+========================= */
+@import '@fontsource-variable/inter';
+@import 'tw-animate-css';
+
+/* Radix color palettes */
+@import '@radix-ui/colors/blue.css';
+@import '@radix-ui/colors/blue-dark.css';
+@import '@radix-ui/colors/blue-alpha.css';
+@import '@radix-ui/colors/amber.css';
+@import '@radix-ui/colors/amber-dark.css';
+@import '@radix-ui/colors/slate.css';
+@import '@radix-ui/colors/slate-dark.css';
+@import '@radix-ui/colors/slate-alpha.css';
+@import '@radix-ui/colors/red.css';
+@import '@radix-ui/colors/red-dark.css';
+
+/* =========================
+   Theme tokens
+========================= */
+@theme {
+  /* Remove default colors */
+  --color-*: initial;
+
+  /* Typography */
+  --font-sans: 'Inter Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Menlo', 'Monaco', 'Courier New', monospace;
+
+  --font-size-1: 0.75rem;
+  --font-size-2: 0.875rem;
+  --font-size-3: 1rem;
+  --font-size-4: 1.125rem;
+  --font-size-5: 1.25rem;
+  --font-size-6: 1.5rem;
+  --font-size-7: 1.875rem;
+  --font-size-8: 2.25rem;
+  --font-size-9: 3rem;
+
+  --line-height-1: 1;
+  --line-height-2: 1.25;
+  --line-height-3: 1.5;
+  --line-height-4: 1.75;
+
+  /* Border radius */
+  --radius: 0.625rem;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  /* Semantic colors - reference runtime variables for dark mode support */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Chart colors */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* Sidebar colors */
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* =========================
+   Runtime theme variables - Light mode
+========================= */
+:root {
+  /* Base colors */
+  --background: var(--slate-1);
+  --foreground: var(--slate-12);
+  --radius: 0.625rem;
+
+  /* Card & Popover */
+  --card: var(--slate-1);
+  --card-foreground: var(--slate-12);
+  --popover: var(--slate-1);
+  --popover-foreground: var(--slate-12);
+
+  /* Primary colors */
+  --primary: var(--blue-9);
+  --primary-foreground: white;
+
+  /* Secondary colors */
+  --secondary: var(--amber-3);
+  --secondary-foreground: var(--amber-11);
+
+  /* Accent colors */
+  --accent: var(--amber-9);
+  --accent-foreground: white;
+
+  /* Muted colors */
+  --muted: var(--slate-3);
+  --muted-foreground: var(--slate-11);
+
+  /* Destructive colors */
+  --destructive: var(--red-9);
+  --destructive-foreground: white;
+
+  /* Border & Input */
+  --border: var(--slate-6);
+  --input: var(--slate-7);
+  --border-subtle: var(--slate-a6);
+
+  /* Ring & Focus */
+  --ring: var(--blue-8);
+  --focus-ring: var(--blue-a8);
+
+  /* Chart colors */
+  --chart-1: var(--blue-9);
+  --chart-2: var(--blue-10);
+  --chart-3: var(--blue-11);
+  --chart-4: var(--amber-9);
+  --chart-5: var(--amber-10);
+
+  /* Sidebar colors */
+  --sidebar: var(--slate-2);
+  --sidebar-foreground: var(--slate-12);
+  --sidebar-primary: var(--blue-9);
+  --sidebar-primary-foreground: white;
+  --sidebar-accent: var(--amber-4);
+  --sidebar-accent-foreground: var(--amber-12);
+  --sidebar-border: var(--slate-6);
+  --sidebar-ring: var(--blue-8);
+
+  /* Outline colors */
+  --outline-border: var(--primary);
+  --outline-foreground: var(--primary);
+  --outline-hover-bg: var(--amber-3);
+}
+
+/* =========================
+   Runtime theme variables - Dark mode
+========================= */
+.dark {
+  /* Base colors */
+  --background: var(--slate-dark-1);
+  --foreground: var(--slate-dark-12);
+
+  /* Card & Popover */
+  --card: var(--slate-dark-2);
+  --card-foreground: var(--slate-dark-12);
+  --popover: var(--slate-dark-2);
+  --popover-foreground: var(--slate-dark-12);
+
+  /* Primary colors */
+  --primary: var(--blue-dark-9);
+  --primary-foreground: white;
+
+  /* Secondary colors */
+  --secondary: var(--amber-dark-3);
+  --secondary-foreground: var(--amber-dark-12);
+
+  /* Accent colors */
+  --accent: var(--amber-dark-9);
+  --accent-foreground: white;
+
+  /* Muted colors */
+  --muted: var(--slate-dark-3);
+  --muted-foreground: var(--slate-dark-11);
+
+  /* Destructive colors */
+  --destructive: var(--red-dark-9);
+  --destructive-foreground: white;
+
+  /* Border & Input */
+  --border: var(--slate-dark-6);
+  --input: var(--slate-dark-7);
+
+  /* Ring & Focus */
+  --ring: var(--blue-dark-8);
+
+  /* Chart colors */
+  --chart-1: var(--blue-dark-9);
+  --chart-2: var(--blue-dark-10);
+  --chart-3: var(--blue-dark-11);
+  --chart-4: var(--amber-dark-9);
+  --chart-5: var(--amber-dark-10);
+
+  /* Sidebar colors */
+  --sidebar: var(--slate-dark-2);
+  --sidebar-foreground: var(--slate-dark-12);
+  --sidebar-primary: var(--blue-dark-9);
+  --sidebar-primary-foreground: white;
+  --sidebar-accent: var(--amber-dark-4);
+  --sidebar-accent-foreground: var(--amber-dark-12);
+  --sidebar-border: var(--slate-dark-6);
+  --sidebar-ring: var(--blue-dark-8);
+
+  /* Outline colors */
+  --outline-border: var(--primary);
+  --outline-foreground: var(--primary);
+  --outline-hover-bg: var(--amber-dark-3);
+}
+
+/* =========================
+   Animations
+========================= */
+@theme utilities {
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+}
+
+/* =========================
+   Custom variants
+========================= */
+@custom-variant data-open {
+  &:where([data-state='open']),
+  &:where([data-open]:not([data-open='false'])) {
+    @slot;
+  }
+}
+
+@custom-variant data-closed {
+  &:where([data-state='closed']),
+  &:where([data-closed]:not([data-closed='false'])) {
+    @slot;
+  }
+}
+
+@custom-variant data-checked {
+  &:where([data-state='checked']),
+  &:where([data-checked]:not([data-checked='false'])) {
+    @slot;
+  }
+}
+
+@custom-variant data-unchecked {
+  &:where([data-state='unchecked']),
+  &:where([data-unchecked]:not([data-unchecked='false'])) {
+    @slot;
+  }
+}
+
+@custom-variant data-selected {
+  &:where([data-selected='true']) {
+    @slot;
+  }
+}
+
+@custom-variant data-disabled {
+  &:where([data-disabled='true']),
+  &:where([data-disabled]:not([data-disabled='false'])) {
+    @slot;
+  }
+}
+
+@custom-variant data-active {
+  &:where([data-state='active']),
+  &:where([data-active]:not([data-active='false'])) {
+    @slot;
+  }
+}
+
+@custom-variant data-horizontal {
+  &:where([data-orientation='horizontal']) {
+    @slot;
+  }
+}
+
+@custom-variant data-vertical {
+  &:where([data-orientation='vertical']) {
+    @slot;
+  }
+}
+
+/* =========================
+   Utilities
+========================= */
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
