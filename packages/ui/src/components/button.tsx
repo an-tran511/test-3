@@ -7,7 +7,7 @@ import { cn } from '@erp/ui/lib/cn';
  * Base styles
  * ------------------------------------------ */
 const buttonBaseStyles =
-  'inline-flex items-center justify-center whitespace-nowrap rounded-lg text-sm font-normal transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0';
+  'inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 cursor-pointer';
 
 /* --------------------------------------------
  * Button variants
@@ -15,14 +15,14 @@ const buttonBaseStyles =
 const buttonVariants = cva(buttonBaseStyles, {
   variants: {
     variant: {
-      default: 'bg-primary text-primary-foreground hover:bg-primary active:bg-primary/95',
+      default: 'bg-primary text-primary-foreground hover:bg-primary/90 active:bg-primary/95',
       destructive:
-        'bg-destructive text-destructive-foreground hover:bg-destructive active:bg-destructive/95',
-      outline:
-        'border border-input bg-background hover:bg-muted/50 hover:text-foreground active:bg-muted',
-      secondary: 'bg-secondary text-secondary-foreground hover:bg-secondary active:bg-secondary',
-      ghost: 'hover:bg-muted/50 hover:text-foreground active:bg-muted',
-      link: 'text-primary underline-offset-4 hover:text-primary hover:underline active:text-primary',
+        'bg-destructive text-destructive-foreground hover:bg-destructive/90 active:bg-destructive/95',
+      outline: 'border border-input bg-background hover:bg-accent hover:text-accent-foreground',
+      secondary:
+        'bg-secondary text-secondary-foreground hover:bg-secondary/80 active:bg-secondary/90',
+      ghost: 'hover:bg-accent hover:text-accent-foreground',
+      link: 'text-primary underline-offset-4 hover:underline',
     },
     size: {
       default: 'h-8 px-3 py-1.5 gap-1.5',
